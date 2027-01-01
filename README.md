@@ -1,10 +1,10 @@
-# 🚀 ngPOS — Angular Real-time Point of Sale (POS) & CRUD
+# ngPOS — Angular Real-time Point of Sale (POS) & CRUD
 
 ngPOS is a modern, responsive, and real-time **Point of Sale (POS) and inventory management platform** built with **Angular 19**, **Tailwind CSS**, and **Firebase**. It provides businesses with a seamless tool to manage products, categories (catalogs), sales history, and process transactions in real time with client-side ticket generation.
 
 ---
 
-## 🛠️ Tecnologías Principales
+## Tecnologías Principales
 
 ![Angular 19](https://img.shields.io/badge/Angular_19-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
@@ -15,19 +15,19 @@ ngPOS is a modern, responsive, and real-time **Point of Sale (POS) and inventory
 
 ---
 
-## ✨ Características Destacadas (Features)
+## Características Destacadas (Features)
 
-*   **🛒 Punto de Venta (POS)**: Interfaz dinámica e intuitiva para seleccionar productos, manejar cantidades, calcular subtotales/totales en tiempo real y completar transacciones.
-*   **📄 Generador de Tickets PDF**: Emisión e impresión local de recibos formateados al instante mediante la integración del lado del cliente con **jsPDF**.
-*   **📦 Gestión de Inventario (CRUD)**: Módulos de administración para crear, editar, listar y eliminar productos y catálogos.
-*   **☁️ Subida de Imágenes a la Nube**: Carga inteligente de imágenes de productos conectada directamente a la API de **Cloudinary**.
-*   **🔒 Autenticación y Permisos**: Seguridad de rutas y control de sesiones mediante **Firebase Auth** y guardianes de ruta (`AuthGuard`), con estados de sesión guardados mediante cookies y localStorage.
-*   **👥 Control de Usuarios**: Módulo para la administración y control de cuentas de usuarios de la plataforma.
-*   **⚡ Arquitectura Reactiva**: Gestión del flujo de datos asíncrono utilizando **RxJS** y observables para una interfaz reactiva e interactiva.
+*   **Punto de Venta (POS)**: Interfaz dinámica e intuitiva para seleccionar productos, manejar cantidades, calcular subtotales/totales en tiempo real y completar transacciones.
+*   **Generador de Tickets PDF**: Emisión e impresión local de recibos formateados al instante mediante la integración del lado del cliente con **jsPDF**.
+*   **Gestión de Inventario (CRUD)**: Módulos de administración para crear, editar, listar y eliminar productos y catálogos.
+*   **Subida de Imágenes a la Nube**: Carga inteligente de imágenes de productos conectada directamente a la API de **Cloudinary**.
+*   **Autenticación y Permisos**: Seguridad de rutas y control de sesiones mediante **Firebase Auth** y guardianes de ruta (`AuthGuard`), con estados de sesión guardados mediante cookies y localStorage.
+*   **Control de Usuarios**: Módulo para la administración y control de cuentas de usuarios de la plataforma.
+*   **Arquitectura Reactiva**: Gestión del flujo de datos asíncrono utilizando **RxJS** y observables para una interfaz reactiva e interactiva.
 
 ---
 
-## 📂 Arquitectura del Proyecto
+## Arquitectura del Proyecto
 
 El código sigue las mejores prácticas de Angular organizando la lógica por módulos y capas de abstracción:
 
@@ -55,7 +55,7 @@ src/
 
 ---
 
-## ⚙️ Configuración y Ejecución Local
+## Configuración y Ejecución Local
 
 ### 1. Requisitos Previos
 *   **Node.js**: v18.x / v20.x / v22.x o superior
@@ -83,16 +83,16 @@ Abre **[http://localhost:4200](http://localhost:4200)** en tu navegador.
 
 ---
 
-## 🚀 Despliegue Continuo (CI/CD)
+## Despliegue Continuo (CI/CD)
 
-El proyecto incluye flujos de trabajo en GitHub Actions ([.github/workflows](file:///Users/lennmonroy/Documents/portfolio/ngCrud/.github/workflows)) que automatizan la compilación y el despliegue hacia **Firebase Hosting** al realizar merges o Pull Requests a la rama `main`.
+El proyecto incluye flujos de trabajo en GitHub Actions ([.github/workflows](.github/workflows)) que automatizan la compilación y el despliegue hacia **Firebase Hosting** al realizar merges o Pull Requests a la rama `main`.
 
 *   **Versión de Entorno Segura**: El workflow está configurado con **Node.js 22** e incluye caché de `npm`.
-*   **Manejo Inteligente de Variables**: Si no se tienen configurados los secretos de desarrollo en GitHub, el workflow utilizará automáticamente el archivo [environments.template.ts](file:///Users/lennmonroy/Documents/portfolio/ngCrud/src/environments/environments.template.ts) como fallback, garantizando que el sitio web compilado en producción siempre tenga llaves válidas para interactuar con Firebase.
+*   **Manejo Inteligente de Variables**: Si no se tienen configurados los secretos de desarrollo en GitHub, el workflow utilizará automáticamente el archivo [environments.template.ts](src/environments/environments.template.ts) como fallback, garantizando que el sitio web compilado en producción siempre tenga llaves válidas para interactuar con Firebase.
 
 ---
 
-## 🔑 Acceso de Prueba (Demostración)
+## Acceso de Prueba (Demostración)
 
 Si deseas explorar y probar la plataforma, puedes iniciar sesión utilizando las siguientes credenciales:
 
@@ -101,3 +101,9 @@ Si deseas explorar y probar la plataforma, puedes iniciar sesión utilizando las
 
 > [!WARNING]
 > Puede que el sistema no funcione correctamente con estas credenciales de prueba.
+
+---
+
+## Documentación adicional
+
+- [Arquitectura, rutas, persistencia y despliegue](docs/ARQUITECTURA.md)
