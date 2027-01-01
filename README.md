@@ -85,10 +85,10 @@ Abre **[http://localhost:4200](http://localhost:4200)** en tu navegador.
 
 ## 🚀 Despliegue Continuo (CI/CD)
 
-El proyecto incluye flujos de trabajo en GitHub Actions ([.github/workflows](file:///Users/lennmonroy/Documents/portfolio/ngCrud/.github/workflows)) que automatizan la compilación y el despliegue hacia **Firebase Hosting** al realizar merges o Pull Requests a la rama `main`.
+El proyecto incluye flujos de trabajo en GitHub Actions ([.github/workflows](.github/workflows)) que automatizan la compilación y el despliegue hacia **Firebase Hosting** al realizar merges o Pull Requests a la rama `main`.
 
 *   **Versión de Entorno Segura**: El workflow está configurado con **Node.js 22** e incluye caché de `npm`.
-*   **Manejo Inteligente de Variables**: Si no se tienen configurados los secretos de desarrollo en GitHub, el workflow utilizará automáticamente el archivo [environments.template.ts](file:///Users/lennmonroy/Documents/portfolio/ngCrud/src/environments/environments.template.ts) como fallback, garantizando que el sitio web compilado en producción siempre tenga llaves válidas para interactuar con Firebase.
+*   **Manejo Inteligente de Variables**: Si no se tienen configurados los secretos de desarrollo en GitHub, el workflow utilizará automáticamente el archivo [environments.template.ts](src/environments/environments.template.ts) como fallback, garantizando que el sitio web compilado en producción siempre tenga llaves válidas para interactuar con Firebase.
 
 ---
 
@@ -101,3 +101,9 @@ Si deseas explorar y probar la plataforma, puedes iniciar sesión utilizando las
 
 > [!WARNING]
 > Puede que el sistema no funcione correctamente con estas credenciales de prueba.
+
+---
+
+## 📚 Documentación adicional
+
+- [Arquitectura, rutas, persistencia y despliegue](docs/ARQUITECTURA.md)
